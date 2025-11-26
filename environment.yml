@@ -1,0 +1,60 @@
+name: tvwidget
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.24
+  - cryptography  # For encryption
+  # Compilers often needed for building sqlcipher wrappers or async drivers
+  - gcc_linux-64  # (Use clang on MacOS)
+  - libffi
+  - pip:
+    # --- Core Web Framework ---
+    - fastapi>=0.104.0
+    - uvicorn[standard]>=0.23.0
+    - pydantic>=2.5.0
+    - pydantic-settings>=2.0.0
+    - python-multipart>=0.0.6  # For file uploads
+
+    # --- Database & ORM ---
+    - sqlalchemy[asyncio]>=2.0.0
+    - alembic>=1.12.0
+    - asyncpg>=0.29.0  # PostgreSQL Async Driver
+    - pgvector>=0.2.0  # Python wrapper for pgvector
+    - aiosqlite>=0.19.0 # Async SQLite
+    # Note: sqlcipher3 usually requires system-level compilation flags (see setup notes)
+
+    # --- AI & Embeddings (Local CPU) ---
+    - onnxruntime>=1.16.0  # CPU version as per spec
+    - transformers>=4.35.0 # For tokenizers
+    - tokenizers>=0.15.0
+
+    # --- Async Tasks & Caching ---
+    - celery>=5.3.0
+    - redis>=5.0.0
+
+    # --- Security & Auth ---
+    - python-jose[cryptography]>=3.3.0 # JWT handling
+    - passlib[bcrypt]>=1.7.4
+    - bleach>=6.0.0  # Input sanitization
+
+    # --- Document Processing ---
+    - pypdf>=3.17.0
+    - python-docx>=1.0.1
+    - markdown>=3.5.0
+    - beautifulsoup4>=4.12.0
+
+    # --- Utilities & Networking ---
+    - httpx>=0.25.0  # Async HTTP client (Relays/Webhooks)
+    - structlog>=23.2.0 # JSON logging
+    - boto3>=1.28.0  # For S3 and Secrets Manager
+    - prometheus-client>=0.19.0
+    - sentry-sdk[fastapi]>=1.35.0
+
+    # --- Testing & Dev ---
+    - pytest>=7.4.0
+    - pytest-asyncio>=0.21.0
+    - ruff>=0.1.0  # Linting
+    - mypy>=1.7.0  # Type checking
