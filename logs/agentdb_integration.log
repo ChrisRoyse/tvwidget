@@ -1,0 +1,376 @@
+{"timestamp": "2025-11-25 22:48:27,973", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,973", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,973", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,973", "level": "INFO", "message": "No memories found for domain: database-optimization"}
+{"timestamp": "2025-11-25 22:48:27,973", "level": "INFO", "message": "No memories found for domain: database-optimization"}
+{"timestamp": "2025-11-25 22:48:27,974", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,974", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,974", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Episode stored: id=10, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Episode stored: id=10, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Episode stored: id=10, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "SAFLA update triggered: episode=10, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "SAFLA update triggered: episode=10, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "SAFLA update triggered: episode=10, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Stored episode 10: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Stored episode 10: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:27,985", "level": "INFO", "message": "Stored episode 10: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,986", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Episode stored: id=11, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Episode stored: id=11, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Episode stored: id=11, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Episode stored: id=11, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Episode stored: id=11, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "SAFLA update triggered: episode=11, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "SAFLA update triggered: episode=11, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "SAFLA update triggered: episode=11, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "SAFLA update triggered: episode=11, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "SAFLA update triggered: episode=11, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Stored episode 11: outcome=success, confidence_delta=0.100, latency=10ms"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Stored episode 11: outcome=success, confidence_delta=0.100, latency=10ms"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Stored episode 11: outcome=success, confidence_delta=0.100, latency=10ms"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Stored episode 11: outcome=success, confidence_delta=0.100, latency=10ms"}
+{"timestamp": "2025-11-25 22:48:27,997", "level": "INFO", "message": "Stored episode 11: outcome=success, confidence_delta=0.100, latency=10ms"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Episode stored: id=12, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Episode stored: id=12, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Episode stored: id=12, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Episode stored: id=12, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Episode stored: id=12, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "SAFLA update triggered: episode=12, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "SAFLA update triggered: episode=12, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "SAFLA update triggered: episode=12, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "SAFLA update triggered: episode=12, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "SAFLA update triggered: episode=12, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Stored episode 12: outcome=failure, confidence_delta=-0.050, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Stored episode 12: outcome=failure, confidence_delta=-0.050, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Stored episode 12: outcome=failure, confidence_delta=-0.050, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Stored episode 12: outcome=failure, confidence_delta=-0.050, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,008", "level": "INFO", "message": "Stored episode 12: outcome=failure, confidence_delta=-0.050, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Episode stored: id=13, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Episode stored: id=13, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Episode stored: id=13, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Episode stored: id=13, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Episode stored: id=13, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "SAFLA update triggered: episode=13, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "SAFLA update triggered: episode=13, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "SAFLA update triggered: episode=13, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "SAFLA update triggered: episode=13, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "SAFLA update triggered: episode=13, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Stored episode 13: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Stored episode 13: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Stored episode 13: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Stored episode 13: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,019", "level": "INFO", "message": "Stored episode 13: outcome=success, confidence_delta=0.100, latency=11ms"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,020", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,596", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,596", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,596", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,597", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=1ms"}
+{"timestamp": "2025-11-25 22:48:40,597", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=1ms"}
+{"timestamp": "2025-11-25 22:48:40,597", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,597", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,597", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Episode stored: id=14, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Episode stored: id=14, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Episode stored: id=14, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "SAFLA update triggered: episode=14, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "SAFLA update triggered: episode=14, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "SAFLA update triggered: episode=14, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Stored episode 14: outcome=success, confidence_delta=0.100, latency=43ms"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Stored episode 14: outcome=success, confidence_delta=0.100, latency=43ms"}
+{"timestamp": "2025-11-25 22:48:40,640", "level": "INFO", "message": "Stored episode 14: outcome=success, confidence_delta=0.100, latency=43ms"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,641", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Episode stored: id=15, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Episode stored: id=15, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Episode stored: id=15, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Episode stored: id=15, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Episode stored: id=15, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "SAFLA update triggered: episode=15, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "SAFLA update triggered: episode=15, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "SAFLA update triggered: episode=15, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "SAFLA update triggered: episode=15, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "SAFLA update triggered: episode=15, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Stored episode 15: outcome=success, confidence_delta=0.100, latency=33ms"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Stored episode 15: outcome=success, confidence_delta=0.100, latency=33ms"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Stored episode 15: outcome=success, confidence_delta=0.100, latency=33ms"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Stored episode 15: outcome=success, confidence_delta=0.100, latency=33ms"}
+{"timestamp": "2025-11-25 22:48:40,675", "level": "INFO", "message": "Stored episode 15: outcome=success, confidence_delta=0.100, latency=33ms"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Episode stored: id=16, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Episode stored: id=16, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Episode stored: id=16, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Episode stored: id=16, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Episode stored: id=16, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "SAFLA update triggered: episode=16, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "SAFLA update triggered: episode=16, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "SAFLA update triggered: episode=16, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "SAFLA update triggered: episode=16, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "SAFLA update triggered: episode=16, factor=0.85"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Stored episode 16: outcome=failure, confidence_delta=-0.050, latency=29ms"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Stored episode 16: outcome=failure, confidence_delta=-0.050, latency=29ms"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Stored episode 16: outcome=failure, confidence_delta=-0.050, latency=29ms"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Stored episode 16: outcome=failure, confidence_delta=-0.050, latency=29ms"}
+{"timestamp": "2025-11-25 22:48:40,704", "level": "INFO", "message": "Stored episode 16: outcome=failure, confidence_delta=-0.050, latency=29ms"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Episode stored: id=17, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Episode stored: id=17, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Episode stored: id=17, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Episode stored: id=17, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Episode stored: id=17, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "SAFLA update triggered: episode=17, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "SAFLA update triggered: episode=17, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "SAFLA update triggered: episode=17, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "SAFLA update triggered: episode=17, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "SAFLA update triggered: episode=17, factor=1.20"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Stored episode 17: outcome=success, confidence_delta=0.100, latency=39ms"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Stored episode 17: outcome=success, confidence_delta=0.100, latency=39ms"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Stored episode 17: outcome=success, confidence_delta=0.100, latency=39ms"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Stored episode 17: outcome=success, confidence_delta=0.100, latency=39ms"}
+{"timestamp": "2025-11-25 22:48:40,743", "level": "INFO", "message": "Stored episode 17: outcome=success, confidence_delta=0.100, latency=39ms"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:48:40,744", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,675", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,675", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,675", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,676", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=1ms"}
+{"timestamp": "2025-11-25 22:49:36,676", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=1ms"}
+{"timestamp": "2025-11-25 22:49:36,676", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,676", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,676", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Episode stored: id=18, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Episode stored: id=18, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Episode stored: id=18, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "SAFLA update triggered: episode=18, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "SAFLA update triggered: episode=18, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "SAFLA update triggered: episode=18, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Stored episode 18: outcome=success, confidence_delta=0.100, latency=229ms"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Stored episode 18: outcome=success, confidence_delta=0.100, latency=229ms"}
+{"timestamp": "2025-11-25 22:49:36,905", "level": "INFO", "message": "Stored episode 18: outcome=success, confidence_delta=0.100, latency=229ms"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:36,906", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:36,907", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,907", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,907", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,907", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,907", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Episode stored: id=19, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Episode stored: id=19, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Episode stored: id=19, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Episode stored: id=19, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Episode stored: id=19, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "SAFLA update triggered: episode=19, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "SAFLA update triggered: episode=19, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "SAFLA update triggered: episode=19, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "SAFLA update triggered: episode=19, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "SAFLA update triggered: episode=19, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Stored episode 19: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Stored episode 19: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Stored episode 19: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Stored episode 19: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,933", "level": "INFO", "message": "Stored episode 19: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Episode stored: id=20, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Episode stored: id=20, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Episode stored: id=20, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Episode stored: id=20, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Episode stored: id=20, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "SAFLA update triggered: episode=20, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "SAFLA update triggered: episode=20, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "SAFLA update triggered: episode=20, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "SAFLA update triggered: episode=20, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "SAFLA update triggered: episode=20, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Stored episode 20: outcome=failure, confidence_delta=-0.050, latency=23ms"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Stored episode 20: outcome=failure, confidence_delta=-0.050, latency=23ms"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Stored episode 20: outcome=failure, confidence_delta=-0.050, latency=23ms"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Stored episode 20: outcome=failure, confidence_delta=-0.050, latency=23ms"}
+{"timestamp": "2025-11-25 22:49:36,956", "level": "INFO", "message": "Stored episode 20: outcome=failure, confidence_delta=-0.050, latency=23ms"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Episode stored: id=21, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Episode stored: id=21, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Episode stored: id=21, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Episode stored: id=21, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Episode stored: id=21, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "SAFLA update triggered: episode=21, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "SAFLA update triggered: episode=21, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "SAFLA update triggered: episode=21, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "SAFLA update triggered: episode=21, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "SAFLA update triggered: episode=21, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Stored episode 21: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Stored episode 21: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Stored episode 21: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Stored episode 21: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,982", "level": "INFO", "message": "Stored episode 21: outcome=success, confidence_delta=0.100, latency=26ms"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,983", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,090", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,090", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,090", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,090", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,090", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,091", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,091", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,091", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Episode stored: id=22, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Episode stored: id=22, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Episode stored: id=22, task=Optimize API endpoint performance, success=True, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "SAFLA update triggered: episode=22, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "SAFLA update triggered: episode=22, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "SAFLA update triggered: episode=22, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Stored episode 22: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Stored episode 22: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,111", "level": "INFO", "message": "Stored episode 22: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,112", "level": "INFO", "message": "Retrieved strategy: confidence=0.70, patterns=0, latency=0ms"}
+{"timestamp": "2025-11-25 22:49:45,113", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,113", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,113", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,113", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,113", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Episode stored: id=23, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Episode stored: id=23, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Episode stored: id=23, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Episode stored: id=23, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Episode stored: id=23, task=Optimize api-optimization task 0, success=True, tokens=200"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "SAFLA update triggered: episode=23, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "SAFLA update triggered: episode=23, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "SAFLA update triggered: episode=23, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "SAFLA update triggered: episode=23, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "SAFLA update triggered: episode=23, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Stored episode 23: outcome=success, confidence_delta=0.100, latency=19ms"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Stored episode 23: outcome=success, confidence_delta=0.100, latency=19ms"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Stored episode 23: outcome=success, confidence_delta=0.100, latency=19ms"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Stored episode 23: outcome=success, confidence_delta=0.100, latency=19ms"}
+{"timestamp": "2025-11-25 22:49:45,132", "level": "INFO", "message": "Stored episode 23: outcome=success, confidence_delta=0.100, latency=19ms"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Episode stored: id=24, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Episode stored: id=24, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Episode stored: id=24, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Episode stored: id=24, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Episode stored: id=24, task=Optimize database-optimization task 1, success=False, tokens=250"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "SAFLA update triggered: episode=24, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "SAFLA update triggered: episode=24, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "SAFLA update triggered: episode=24, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "SAFLA update triggered: episode=24, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "SAFLA update triggered: episode=24, factor=0.85"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Stored episode 24: outcome=failure, confidence_delta=-0.050, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Stored episode 24: outcome=failure, confidence_delta=-0.050, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Stored episode 24: outcome=failure, confidence_delta=-0.050, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Stored episode 24: outcome=failure, confidence_delta=-0.050, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,152", "level": "INFO", "message": "Stored episode 24: outcome=failure, confidence_delta=-0.050, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Episode stored: id=25, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Episode stored: id=25, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Episode stored: id=25, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Episode stored: id=25, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Episode stored: id=25, task=Optimize frontend-optimization task 2, success=True, tokens=300"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "SAFLA update triggered: episode=25, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "SAFLA update triggered: episode=25, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "SAFLA update triggered: episode=25, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "SAFLA update triggered: episode=25, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "SAFLA update triggered: episode=25, factor=1.20"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Stored episode 25: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Stored episode 25: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Stored episode 25: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Stored episode 25: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Stored episode 25: outcome=success, confidence_delta=0.100, latency=20ms"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,172", "level": "INFO", "message": "Session consolidation complete: test-session-001"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "INFO", "message": "✅ AgentDB schema validation passed: 26 tables, /home/cabdru/tvwidget/.agentdb/reasoningbank.db"}

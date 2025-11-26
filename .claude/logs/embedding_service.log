@@ -1,0 +1,12 @@
+{"timestamp": "2025-11-25 22:41:07,808", "level": "INFO", "module": "EmbeddingService", "message": "Initialized with sentence-transformers (all-MiniLM-L6-v2)"}
+{"timestamp": "2025-11-25 22:41:07,808", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: True)"}
+{"timestamp": "2025-11-25 22:41:15,355", "level": "INFO", "module": "EmbeddingService", "message": "Initialized with sentence-transformers (all-MiniLM-L6-v2)"}
+{"timestamp": "2025-11-25 22:41:15,355", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: True)"}
+{"timestamp": "2025-11-25 22:48:27,970", "level": "WARNING", "module": "EmbeddingService", "message": "sentence-transformers not available, using hash-based fallback. Install with: pip install sentence-transformers"}
+{"timestamp": "2025-11-25 22:48:27,971", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: False)"}
+{"timestamp": "2025-11-25 22:48:40,594", "level": "WARNING", "module": "EmbeddingService", "message": "sentence-transformers not available, using hash-based fallback. Install with: pip install sentence-transformers"}
+{"timestamp": "2025-11-25 22:48:40,594", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: False)"}
+{"timestamp": "2025-11-25 22:49:36,673", "level": "WARNING", "module": "EmbeddingService", "message": "sentence-transformers not available, using hash-based fallback. Install with: pip install sentence-transformers"}
+{"timestamp": "2025-11-25 22:49:36,673", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: False)"}
+{"timestamp": "2025-11-25 22:49:45,088", "level": "WARNING", "module": "EmbeddingService", "message": "sentence-transformers not available, using hash-based fallback. Install with: pip install sentence-transformers"}
+{"timestamp": "2025-11-25 22:49:45,088", "level": "INFO", "module": "EmbeddingService", "message": "EmbeddingService initialized at 384D (transformer_mode: False)"}

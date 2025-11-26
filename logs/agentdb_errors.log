@@ -1,0 +1,192 @@
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,021", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:28,022", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:48:40,745", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,984", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:36,985", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,173", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "ERROR", "message": "AgentDB Error: retrieval_failure"}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
+{"timestamp": "2025-11-25 22:49:45,174", "level": "CRITICAL", "message": "Circuit breaker triggered: 5 consecutive retrieval failures. Disabling AgentDB retrievals for this session."}
