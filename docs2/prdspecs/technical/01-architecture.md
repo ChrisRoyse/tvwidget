@@ -394,6 +394,59 @@ CREATE TABLE api_keys (
 );
 ```
 
+**Table: users** (Master Registry - Human User Authentication)
+```sql
+CREATE TABLE users (
+    user_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    tenant_id UUID NOT NULL REFERENCES tenants(tenant_id) ON DELETE CASCADE,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL,  -- bcrypt hash
+    full_name VARCHAR(255) NOT NULL,
+    role VARCHAR(50) NOT NULL CHECK (role IN ('admin', 'manager', 'viewer')),
+
+    -- Status
+    is_active BOOLEAN DEFAULT TRUE,
+    email_verified BOOLEAN DEFAULT FALSE,
+    last_login_at TIMESTAMP WITH TIME ZONE,
+
+    -- Timestamps
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    updated_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+
+    -- Indexes
+    INDEX idx_users_email (email),
+    INDEX idx_users_tenant (tenant_id),
+    UNIQUE (tenant_id, email)  -- Email unique per tenant
+);
+
+-- NO customer data in this table, only authentication metadata
+```
+
+**Table: user_sessions** (Master Registry - JWT Session Management)
+```sql
+CREATE TABLE user_sessions (
+    session_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL REFERENCES users(user_id) ON DELETE CASCADE,
+    jwt_token_hash VARCHAR(64) NOT NULL,  -- SHA-256 hash of JWT
+    refresh_token_hash VARCHAR(64) NOT NULL UNIQUE,  -- SHA-256 hash of refresh token
+
+    -- Session metadata
+    ip_address INET,
+    user_agent TEXT,
+    expires_at TIMESTAMP WITH TIME ZONE NOT NULL,
+
+    -- Timestamps
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    last_used_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+
+    -- Indexes
+    INDEX idx_user_sessions_user (user_id),
+    INDEX idx_user_sessions_token (jwt_token_hash),
+    INDEX idx_user_sessions_refresh (refresh_token_hash),
+    INDEX idx_user_sessions_expires (expires_at)
+);
+```
+
 ### 5.2 Tenant-Scoped DB Tables
 
 **Table: company_profile**
@@ -552,10 +605,14 @@ CREATE TABLE org_units (
     orgunit_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     subtenant_id UUID REFERENCES sub_tenants(subtenant_id) ON DELETE CASCADE,
     name VARCHAR(255) NOT NULL,
-    manager_user_id UUID,
+    manager_user_id UUID,  -- References users.user_id in Master DB (cross-database FK)
     autonomy_radius FLOAT DEFAULT 0.3 CHECK (autonomy_radius BETWEEN 0.1 AND 0.9),
     settings JSONB DEFAULT '{}'::jsonb,
-    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+
+    -- Note: manager_user_id references users table in Master Registry
+    -- Enforced via application logic (not database FK due to cross-database constraint)
+    CONSTRAINT valid_manager CHECK (manager_user_id IS NULL OR manager_user_id::text ~ '^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$')
 );
 ```
 
@@ -643,6 +700,66 @@ CREATE TABLE relay_jobs (
 
     -- Deduplication constraint
     UNIQUE (audio_hash, DATE(created_at))
+);
+```
+
+**Table: feedback_loop** (Tenant-Scoped - Dispute Management)
+```sql
+CREATE TABLE feedback_loop (
+    feedback_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    insight_id UUID NOT NULL REFERENCES alignment_insights(id) ON DELETE CASCADE,
+    employee_id UUID NOT NULL,
+
+    -- Dispute Details
+    dispute_reason TEXT NOT NULL,
+    dispute_category VARCHAR(50) CHECK (dispute_category IN ('incorrect_signal', 'wrong_interpretation', 'outdated_north_star', 'technical_error')),
+    proposed_correction TEXT,
+
+    -- Processing Status
+    status VARCHAR(20) DEFAULT 'pending'
+        CHECK (status IN ('pending', 'under_review', 'accepted', 'rejected', 'resolved')),
+    reviewer_user_id UUID,  -- References users.user_id in Master DB
+    review_notes TEXT,
+    resolution_action VARCHAR(50),  -- 'recalculate', 'update_north_star', 'no_action', 'manual_override'
+
+    -- Timestamps
+    submitted_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+    reviewed_at TIMESTAMP WITH TIME ZONE,
+    resolved_at TIMESTAMP WITH TIME ZONE,
+
+    -- Indexes
+    INDEX idx_feedback_loop_insight (insight_id),
+    INDEX idx_feedback_loop_employee (employee_id),
+    INDEX idx_feedback_loop_status (status)
+);
+```
+
+**Table: data_retention_log** (Tenant-Scoped - GDPR Compliance Tracking)
+```sql
+CREATE TABLE data_retention_log (
+    log_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+
+    -- Deletion Details
+    entity_type VARCHAR(50) NOT NULL CHECK (entity_type IN ('alignment_insight', 'relay_job', 'source_document', 'employee_record')),
+    entity_id UUID NOT NULL,
+    deletion_reason VARCHAR(50) NOT NULL CHECK (deletion_reason IN ('soft_delete_expiry', 'gdpr_erasure', 'tenant_termination', 'manual_deletion')),
+
+    -- Soft Delete Tracking
+    soft_deleted_at TIMESTAMP WITH TIME ZONE,
+    hard_deleted_at TIMESTAMP WITH TIME ZONE,
+    grace_period_days INTEGER DEFAULT 30,
+
+    -- Audit
+    deleted_by_user_id UUID,  -- References users.user_id in Master DB
+    deletion_metadata JSONB,  -- Original record snapshot (anonymized)
+
+    -- Timestamps
+    logged_at TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+
+    -- Indexes
+    INDEX idx_data_retention_entity (entity_type, entity_id),
+    INDEX idx_data_retention_soft_delete (soft_deleted_at),
+    INDEX idx_data_retention_hard_delete (hard_deleted_at)
 );
 ```
 

@@ -62,7 +62,7 @@
 
 ## 2. Authentication & Authorization
 
-### 2.1 API Key Authentication
+### 2.1 API Key Authentication (Desktop Agents)
 
 **Header:** `X-API-Key: {api_key}`
 
@@ -89,7 +89,56 @@
 - Keys CAN be revoked instantly via is_active flag
 - Failed authentication attempts logged for security monitoring
 
-### 2.2 Scope-Based Authorization
+### 2.2 JWT Authentication (Dashboard Users)
+
+**Header:** `Authorization: Bearer {jwt_token}`
+
+**Token Format:** JWT (JSON Web Token) with HS256 signing
+
+**JWT Payload:**
+```json
+{
+  "user_id": "550e8400-e29b-41d4-a716-446655440000",
+  "tenant_id": "660f9511-f3ac-52e5-b827-557766551111",
+  "email": "admin@example.com",
+  "role": "admin",
+  "iat": 1732654800,
+  "exp": 1732741200
+}
+```
+
+**Authentication Flow:**
+```
+1. User submits email + password to POST /v1/auth/login
+2. Server validates credentials (bcrypt password verification)
+3. Server generates JWT (24-hour expiration) + refresh token (30-day expiration)
+4. Server stores JWT hash + refresh token hash in user_sessions table
+5. Client stores JWT in HTTP-only cookie or local storage
+6. Subsequent requests include Authorization: Bearer {jwt} header
+7. Middleware validates JWT signature, checks expiration, verifies session exists
+8. If valid: Inject user_id + tenant_id into request.state
+9. If invalid/expired: Return 401 Unauthorized
+```
+
+**Refresh Token Flow:**
+```
+1. When JWT expires, client sends refresh_token to POST /v1/auth/refresh
+2. Server validates refresh token hash in user_sessions table
+3. If valid: Generate new JWT + new refresh token, invalidate old tokens
+4. If invalid: Return 401, require full login
+```
+
+**Security Requirements:**
+- JWT secret MUST be stored in AWS Secrets Manager (min 256 bits)
+- JWT MUST be signed with HS256 (HMAC with SHA-256)
+- JWT expiration: 24 hours (configurable)
+- Refresh token expiration: 30 days (configurable)
+- All tokens MUST be transmitted over HTTPS only
+- Tokens MUST be stored hashed (SHA-256) in database
+- Failed login attempts MUST be rate-limited (5 attempts per 15 minutes per email)
+- Brute-force protection via exponential backoff
+
+### 2.3 Scope-Based Authorization
 
 **Available Scopes:**
 - `read`: GET operations (view documents, insights, webhooks)
@@ -101,7 +150,30 @@
 - Middleware checks required scope before routing to handler
 - Missing scope returns `403 Forbidden` with `insufficient_scope` error
 
-### 2.3 Tenant Context Isolation
+### 2.4 Role-Based Access Control (RBAC)
+
+**Available Roles:**
+- `admin`: Full access to all tenant resources, user management, configuration
+- `manager`: Access to org unit data, employee insights, dashboard (read/write)
+- `viewer`: Read-only access to dashboard and insights
+
+**Permission Matrix:**
+
+| Operation | Admin | Manager | Viewer |
+|-----------|-------|---------|--------|
+| Upload MVV documents | ✅ | ❌ | ❌ |
+| Update company profile | ✅ | ❌ | ❌ |
+| Create/delete users | ✅ | ❌ | ❌ |
+| Configure webhooks | ✅ | ❌ | ❌ |
+| View all insights | ✅ | ✅ (own org unit) | ✅ |
+| View dashboard | ✅ | ✅ | ✅ |
+| Submit feedback/disputes | ✅ | ✅ | ✅ |
+
+**Enforcement:**
+- Middleware checks `request.state.user_role` before routing to handler
+- Missing role returns `403 Forbidden` with `insufficient_permissions` error
+
+### 2.5 Tenant Context Isolation
 
 **Critical Security Rule:** ALL database queries MUST be tenant-scoped
 
@@ -132,7 +204,204 @@ query = select(Document).where(Document.id == document_id)  # ❌ Cross-tenant l
 
 ## 3. Core Endpoint Contracts
 
-### 3.1 POST /v1/documents/upload
+### 3.1 POST /v1/auth/login
+
+**Purpose:** Authenticate dashboard user with email and password
+
+**Authentication:** None (public endpoint)
+
+**Request:**
+```http
+POST /v1/auth/login HTTP/1.1
+Host: api.leapable.ai
+Content-Type: application/json
+
+{
+  "email": "admin@example.com",
+  "password": "SecurePassword123!"
+}
+```
+
+**Request Schema:**
+| Field | Type | Required | Validation | Description |
+|-------|------|----------|------------|-------------|
+| `email` | string | Yes | Valid email format | User email address |
+| `password` | string | Yes | Min 8 chars | User password (plaintext, bcrypt on server) |
+
+**Success Response (200 OK):**
+```json
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "refresh_token": "rt_1a2b3c4d5e6f7g8h9i0j...",
+  "token_type": "Bearer",
+  "expires_in": 86400,
+  "user": {
+    "user_id": "550e8400-e29b-41d4-a716-446655440000",
+    "email": "admin@example.com",
+    "full_name": "Admin User",
+    "role": "admin",
+    "tenant_id": "660f9511-f3ac-52e5-b827-557766551111"
+  }
+}
+```
+
+**Error Responses:**
+| Status | Error Code | Condition | Message |
+|--------|------------|-----------|---------|
+| 401 | `invalid_credentials` | Email or password incorrect | "Invalid email or password" |
+| 429 | `rate_limit_exceeded` | Too many login attempts | "Too many login attempts. Try again in 15 minutes." |
+| 403 | `account_disabled` | User account inactive | "Account disabled. Contact administrator." |
+
+**Security:**
+- Rate limiting: 5 attempts per 15 minutes per email
+- Failed attempts logged with IP address
+- Password never logged or returned in responses
+- Exponential backoff after failed attempts
+
+---
+
+### 3.2 POST /v1/auth/refresh
+
+**Purpose:** Refresh expired JWT using refresh token
+
+**Authentication:** None (public endpoint, requires refresh token)
+
+**Request:**
+```http
+POST /v1/auth/refresh HTTP/1.1
+Host: api.leapable.ai
+Content-Type: application/json
+
+{
+  "refresh_token": "rt_1a2b3c4d5e6f7g8h9i0j..."
+}
+```
+
+**Success Response (200 OK):**
+```json
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "refresh_token": "rt_9z8y7x6w5v4u3t2s1r0q...",
+  "token_type": "Bearer",
+  "expires_in": 86400
+}
+```
+
+**Error Responses:**
+| Status | Error Code | Condition |
+|--------|------------|-----------|
+| 401 | `invalid_token` | Refresh token invalid or expired |
+| 401 | `session_revoked` | Session manually revoked by admin |
+
+---
+
+### 3.3 POST /v1/auth/logout
+
+**Purpose:** Invalidate JWT and refresh token (logout)
+
+**Authentication:** Required (JWT Bearer token)
+
+**Request:**
+```http
+POST /v1/auth/logout HTTP/1.1
+Host: api.leapable.ai
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+```
+
+**Success Response (204 No Content):**
+```
+(Empty response body)
+```
+
+**Implementation:**
+- Deletes session from `user_sessions` table
+- JWT added to blacklist (Redis, TTL = remaining token lifetime)
+
+---
+
+### 3.4 POST /v1/users
+
+**Purpose:** Create new dashboard user (admin only)
+
+**Authentication:** Required (JWT, role: admin)
+
+**Request:**
+```http
+POST /v1/users HTTP/1.1
+Host: api.leapable.ai
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+Content-Type: application/json
+
+{
+  "email": "manager@example.com",
+  "password": "SecurePassword123!",
+  "full_name": "Manager User",
+  "role": "manager"
+}
+```
+
+**Success Response (201 Created):**
+```json
+{
+  "user_id": "770f9511-f3ac-52e5-b827-557766551888",
+  "email": "manager@example.com",
+  "full_name": "Manager User",
+  "role": "manager",
+  "is_active": true,
+  "email_verified": false,
+  "created_at": "2025-11-26T18:30:45.123Z"
+}
+```
+
+**Error Responses:**
+| Status | Error Code | Condition |
+|--------|------------|-----------|
+| 409 | `email_exists` | Email already registered for this tenant |
+| 403 | `insufficient_permissions` | Non-admin user attempting to create user |
+
+---
+
+### 3.5 POST /v1/feedback
+
+**Purpose:** Submit dispute/feedback on alignment insight
+
+**Authentication:** Required (JWT or API Key)
+
+**Request:**
+```http
+POST /v1/feedback HTTP/1.1
+Host: api.leapable.ai
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+Content-Type: application/json
+
+{
+  "insight_id": "aa0f9511-f3ac-52e5-b827-557766551444",
+  "dispute_category": "wrong_interpretation",
+  "dispute_reason": "The meeting was about customer feedback, not internal process optimization.",
+  "proposed_correction": "Should align more strongly with Customer Obsession value."
+}
+```
+
+**Success Response (201 Created):**
+```json
+{
+  "feedback_id": "bb0f9511-f3ac-52e5-b827-557766551555",
+  "insight_id": "aa0f9511-f3ac-52e5-b827-557766551444",
+  "status": "pending",
+  "submitted_at": "2025-11-26T19:15:30.456Z",
+  "estimated_review_time": "24-48 hours"
+}
+```
+
+**Error Responses:**
+| Status | Error Code | Condition |
+|--------|------------|-----------|
+| 404 | `insight_not_found` | Insight ID doesn't exist |
+| 409 | `duplicate_feedback` | Feedback already submitted for this insight |
+
+---
+
+### 3.6 POST /v1/documents/upload
 
 **Purpose:** Upload MVV or reference documents for embedding generation
 
